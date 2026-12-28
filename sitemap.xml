@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben.html</loc>
@@ -901,16 +901,10 @@
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/vorstand-und-fakultaet.html</loc>
   </url>
   <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/angiogenese.html</loc>
-  </url>
-  <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/das-neue-labor.html</loc>
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/klinische-forschergruppe.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/stiftungsprofessur.html</loc>
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/amtsantritt.html</loc>
@@ -1032,4 +1026,25 @@
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/07-essen/leben/unser-haus.html</loc>
   </url>
-<url><loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/oberarzt-sonnyboy.html</loc></url><url><loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/index.html</loc></url><url><loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/index.html</loc></url></urlset>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/oberarzt-sonnyboy.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/index.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/index.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/wissenschaftliches-konzept.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/die-naechste-generation.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/fruchtfliegen.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/joerg-wilting.html</loc>
+  </url>
+</urlset>
