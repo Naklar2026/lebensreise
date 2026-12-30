@@ -9,15 +9,16 @@
   <style>
     /* Das historische Dokument bleibt unbeschnitten und lesbar; die Überschrift
        liegt darunter statt über dem Brieftext. */
+    nav.topnav { position: sticky; top: 0; }
     .seitenkopf.berufung-kopf {
-      height: auto; min-height: 0; padding: 0; display: flex;
+      height: auto; min-height: 0; padding: 1rem 0 0; display: flex;
       flex-direction: column; align-items: stretch; justify-content: flex-end;
       background: #e9e6df; overflow: hidden;
     }
     .berufung-kopf::before, .berufung-kopf::after { display: none; }
     .berufung-kopf .berufung-faksimile {
-      position: relative; z-index: 1; width: 100%; max-width: 1200px;
-      height: auto; display: block; margin: 0 auto; object-fit: contain;
+      position: relative; z-index: 1; width: calc(100% - 2rem); max-width: 820px;
+      height: auto; display: block; margin: 0 auto 1rem; object-fit: contain;
     }
     .berufung-kopf .hero-overlay {
       position: relative; inset: auto; width: 100%; max-width: none; box-sizing: border-box;
@@ -26,7 +27,7 @@
     }
     .berufung-kopf .hero-overlay h1 { margin: .25rem 0 0; color: inherit; }
     .berufung-kopf .hero-overlay .eyebrow { margin: 0; color: inherit; }
-    .berufung-kopf .hero-overlay .hero-subtitle { margin: .4rem 0 0; color: inherit; }
+    .berufung-kopf .hero-overlay .hero-subtitle { max-width: none; margin: .4rem auto 0; text-align:center; color: inherit; }
   </style>
   <script data-goatcounter="https://lothar-schweigerer.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
@@ -45,11 +46,11 @@
 </nav>
 <header class="seitenkopf berufung-kopf">
   <img class="berufung-faksimile" src="../../../images/goettingen/header/die-berufung-header.jpg"
-       width="2070" height="835" alt="Ausschnitt aus dem Rufschreiben vom 26. Juni 2001 auf die C4-Professur Kinderheilkunde I der Universität Göttingen.">
+       width="2070" height="1225" alt="Briefkopf und Auszug aus dem Rufschreiben vom 26. Juni 2001 auf die C4-Professur Kinderheilkunde I der Universität Göttingen.">
   <div class="hero-overlay">
     <p class="eyebrow">Lebensweg · Göttingen · Klinik</p>
     <h1>Die Berufung</h1>
-    <p class="hero-subtitle">Rufschreiben vom 26. Juni 2001</p>
+    <p class="hero-subtitle">Rufschreiben vom 26. Juni 2001 (Auszüge)</p>
   </div>
 </header>
 <main>
@@ -61,12 +62,12 @@
 
     <h2>Eine Viertelstunde in St. Clemens</h2>
     <p>Ich machte mich auf den Weg nach Hannover. Nach meiner Ankunft am Hauptbahnhof schlenderte ich durch die Innenstadt. Beziehungsweise durch das, was davon noch übrig war. Der Krieg hatte den Großteil der Stadt zerstört, und was man anschließend aufgebaut hatte, haute einen nicht unbedingt vom Hocker. Gut, dass ich nicht nach Hannover berufen wurde, dachte ich. Immerhin gab es noch einen kleinen Rest Altstadt.</p>
-    <p>Ich war wieder mal überpünktlich. Ich vertrat mir noch etwas die Beine und entdeckte um die Ecke eine wunderschöne Kirche: die Basilika St. Clemens. Da geh ich jetzt rein, dachte ich. Außer mir war niemand da. Es war still, und ich musste an meinen Vater denken. Er war erst vor einigen Monaten gestorben (siehe <a href="../../../was-geblieben-ist/meine-eltern/mein-vater/tod-meines-vaters.html">Wie mein Vater gestorben ist</a>). Ich wusste, wie gerne er meine Berufung nach Göttingen miterlebt hätte. Nun war der Brief da, aber kein Vater mehr.</p>
+    <p>Ich war wieder mal überpünktlich. Ich vertrat mir noch etwas die Beine und entdeckte um die Ecke eine wunderschöne Kirche: die Basilika St. Clemens. Da geh ich jetzt rein, dachte ich. Außer mir war niemand da. Es war still, und ich musste an meinen Vater denken. <a href="../../../was-geblieben-ist/meine-eltern/mein-vater/tod-meines-vaters.html">Er war erst vor einigen Monaten gestorben</a>. Ich wusste, wie gerne er meine Berufung nach Göttingen miterlebt hätte. Nun war der Brief da, aber kein Vater mehr.</p>
     <p>Ich zündete ein Dauerlicht an, setzte mich vor den Altar und blieb eine Weile einfach sitzen. Die Stille, die Nähe zu meinem Vater und das Bewusstsein, dass ich wider Erwarten meinen Traum hatte wahr machen können, überwältigten mich. Ich musste weinen. Ich war glücklich und gleichzeitig traurig.</p>
     <p>Ich blieb noch einige Minuten. Es war einer jener seltenen Augenblicke, in denen ich meinem Vater auch nach seinem Tod noch einmal ganz nahe war.</p>
 
     <figure style="margin: 1.6rem auto 2rem; max-width: 840px;">
-      <a href="../../../images/goettingen/die-berufung-basilika.jpg"><img src="../../../images/goettingen/die-berufung-basilika.jpg" alt="Blick durch die leeren Kirchenbänke auf den Hauptaltar und die Orgel der Basilika St. Clemens in Hannover" width="1280" height="854" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;"></a>
+      <a href="../../../images/goettingen/header/die-berufung-basilika.jpg"><img src="../../../images/goettingen/header/die-berufung-basilika.jpg" alt="Blick durch die leeren Kirchenbänke auf den Hauptaltar und die Orgel der Basilika St. Clemens in Hannover" width="1280" height="854" decoding="async" onerror="this.onerror=null;this.src='../../../images/goettingen/die-berufung-basilika.jpg';this.parentElement.href=this.src;" style="display:block;width:100%;height:auto;"></a>
       <figcaption style="font-size:0.85em;line-height:1.5;margin-top:0.5rem;">Basilika St. Clemens in Hannover, Blick zum Altar (2023). Foto: Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230321_Basilika_Sankt_Clemens_Hannover_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>; verkleinerte Bildfassung, sonst unverändert.</figcaption>
     </figure>
 
