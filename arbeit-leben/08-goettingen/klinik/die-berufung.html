@@ -7,27 +7,92 @@
   <title>Die Berufung · Lothar Schweigerer</title>
   <link rel="stylesheet" href="../../../style.css">
   <style>
-    /* Das historische Dokument bleibt unbeschnitten und lesbar; die Überschrift
-       liegt darunter statt über dem Brieftext. */
+    /* Wie die übrigen Göttinger Kapitel: ein durchgehender Hero mit Titel
+       links unten. Das Faksimile steht rechts, ohne Beschnitt. */
     nav.topnav { position: sticky; top: 0; }
     .seitenkopf.berufung-kopf {
-      height: auto; min-height: 0; padding: 1rem 0 0; display: flex;
-      flex-direction: column; align-items: stretch; justify-content: flex-end;
-      background: #e9e6df; overflow: hidden;
+      height: auto;
+      min-height: 58vh;
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+      grid-template-areas: "titel brief";
+      align-items: end;
+      gap: clamp(2rem, 5vw, 6rem);
+      padding: clamp(2rem, 5vh, 4rem) var(--lr-section-x, 8vw) 4rem;
+      background: #a0907f;
+      isolation: isolate;
+      overflow: hidden;
     }
-    .berufung-kopf::before, .berufung-kopf::after { display: none; }
+    .berufung-kopf::before {
+      content: "";
+      position: absolute;
+      inset: -10px;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(79,64,51,.46) 0%, rgba(100,84,67,.26) 43%, rgba(132,113,94,.12) 100%),
+        linear-gradient(0deg, rgba(65,49,38,.30), transparent 65%),
+        url('../../../images/goettingen/inhalt/die-berufung-basilika.jpg') center 52% / cover no-repeat;
+      filter: blur(2px);
+      pointer-events: none;
+    }
+    .berufung-kopf::after { display: none; }
     .berufung-kopf .berufung-faksimile {
-      position: relative; z-index: 1; width: calc(100% - 2rem); max-width: 820px;
-      height: auto; display: block; margin: 0 auto 1rem; object-fit: contain;
+      grid-area: brief;
+      position: relative;
+      z-index: 1;
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 48vh;
+      justify-self: end;
+      align-self: center;
+      margin: 0;
+      object-fit: contain;
+      background: #fff;
+      box-shadow: 0 14px 45px rgba(0,0,0,.36);
     }
     .berufung-kopf .hero-overlay {
-      position: relative; inset: auto; width: 100%; max-width: none; box-sizing: border-box;
-      margin: 0; padding: 1.15rem 1.25rem 1.4rem; text-align: center;
-      background: #343632; color: #fff; transform: none;
+      grid-area: titel;
+      position: relative;
+      inset: auto;
+      width: 100%;
+      max-width: 850px;
+      margin: 0;
+      padding: 0;
+      text-align: left;
+      background: transparent;
+      color: #fffaf2;
+      transform: none;
     }
-    .berufung-kopf .hero-overlay h1 { margin: .25rem 0 0; color: inherit; }
-    .berufung-kopf .hero-overlay .eyebrow { margin: 0; color: inherit; }
-    .berufung-kopf .hero-overlay .hero-subtitle { max-width: none; margin: .4rem auto 0; text-align:center; color: inherit; }
+    .berufung-kopf .hero-overlay h1 {
+      font-size: clamp(2.6rem, 5.2vw, 5.2rem);
+      color: inherit;
+    }
+    .berufung-kopf .hero-overlay .hero-subtitle {
+      max-width: none;
+      margin: 0;
+      text-align: left;
+      font-size: clamp(1rem, 1.65vw, 1.4rem);
+      color: #fffaf2;
+    }
+    @media (max-width: 800px) {
+      .seitenkopf.berufung-kopf {
+        min-height: 0;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "brief" "titel";
+        gap: 1.8rem;
+        padding: 2rem var(--lr-section-x, 5.5vw) 2.5rem;
+      }
+      .berufung-kopf .berufung-faksimile {
+        max-height: none;
+        width: min(100%, 680px);
+        justify-self: center;
+      }
+      .berufung-kopf .hero-overlay h1 {
+        font-size: clamp(2.5rem, 8vw, 4rem);
+      }
+    }
   </style>
   <script data-goatcounter="https://lothar-schweigerer.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
@@ -67,7 +132,7 @@
     <p>Ich blieb noch einige Minuten. Es war einer jener seltenen Augenblicke, in denen ich meinem Vater auch nach seinem Tod noch einmal ganz nahe war.</p>
 
     <figure style="margin: 1.6rem auto 2rem; max-width: 840px;">
-      <a href="../../../images/goettingen/inhalt/"><img src="../../../images/goettingen/inhalt/die-berufung-basilika.jpg" alt="Blick durch die leeren Kirchenbänke auf den Hauptaltar und die Orgel der Basilika St. Clemens in Hannover" width="1280" height="854" decoding="async" onerror="this.onerror=null;this.src='../../../images/goettingen/die-berufung-basilika.jpg';this.parentElement.href=this.src;" style="display:block;width:100%;height:auto;"></a>
+      <a href="../../../images/goettingen/inhalt/die-berufung-basilika.jpg"><img src="../../../images/goettingen/inhalt/die-berufung-basilika.jpg" alt="Blick durch die leeren Kirchenbänke auf den Hauptaltar und die Orgel der Basilika St. Clemens in Hannover" width="1280" height="854" decoding="async" style="display:block;width:100%;height:auto;"></a>
       <figcaption style="font-size:0.85em;line-height:1.5;margin-top:0.5rem;">Basilika St. Clemens in Hannover, Blick zum Altar (2023). Foto: Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230321_Basilika_Sankt_Clemens_Hannover_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>; verkleinerte Bildfassung, sonst unverändert.</figcaption>
     </figure>
 
