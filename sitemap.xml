@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben.html</loc>
@@ -365,54 +365,6 @@
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/07-essen/leben/</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/akademische-schrebergaertner.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/bergmann.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/gaertner.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/haus-gegenueber.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/leititis.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/paul.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/der-brief.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/lakomek.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/fremdkoerper.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/ankommen-in-goettingen.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/haus-in-nikolausberg.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/</loc>
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/09-berlin/abschied-berlin.html</loc>
@@ -856,9 +808,6 @@
     <loc>https://www.lothar-schweigerer.de/was-geblieben-ist/vom-scheitern.html</loc>
   </url>
   <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/das-ende.html</loc>
-  </url>
-  <url>
     <loc>https://www.lothar-schweigerer.de/was-geblieben-ist/autoritaeten-und-menschen.html</loc>
   </url>
   <url>
@@ -890,36 +839,6 @@
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/09-berlin/begegnungen/simon-preis.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/eigene-wege.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/es-ging-auch-anders.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/vorstand-und-fakultaet.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/das-neue-labor.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/klinische-forschergruppe.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/die-berufung.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/amtsantritt.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/drei-kinderkliniken.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/verwaltung.html</loc>
-  </url>
-  <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/abschied-nach-berlin.html</loc>
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/06-marburg/begegnungen/andreas-leonhard.html</loc>
@@ -1030,16 +949,43 @@
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/07-essen/leben/unser-haus.html</loc>
   </url>
   <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/akademische-schrebergaertner.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/bergmann.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/eigene-wege.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/es-ging-auch-anders.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/gaertner.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/haus-gegenueber.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/joerg-wilting.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/leititis.html</loc>
+  </url>
+  <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/oberarzt-sonnyboy.html</loc>
   </url>
   <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/index.html</loc>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/paul.html</loc>
   </url>
   <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/index.html</loc>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/vorstand-und-fakultaet.html</loc>
   </url>
   <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/wissenschaftliches-konzept.html</loc>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/das-neue-labor.html</loc>
   </url>
   <url>
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/die-naechste-generation.html</loc>
@@ -1048,6 +994,63 @@
     <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/fruchtfliegen.html</loc>
   </url>
   <url>
-    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/begegnungen/joerg-wilting.html</loc>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/klinische-forschergruppe.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/forschung/wissenschaftliches-konzept.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/amtsantritt.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/das-ende.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/der-brief.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/die-berufung.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/die-kinder.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/drei-kinderkliniken.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/fremdkoerper.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/klinisches-konzept.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/lakomek.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/meine-kinderklinik.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/klinik/verwaltung.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/abschied-nach-berlin.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/ankommen-in-goettingen.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/haus-in-nikolausberg.html</loc>
+  </url>
+  <url>
+    <loc>https://www.lothar-schweigerer.de/arbeit-leben/08-goettingen/leben/</loc>
   </url>
 </urlset>
